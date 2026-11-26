@@ -1,0 +1,75 @@
+{
+ "slug": "casa-triplex-temporada",
+ "ref": "LA-201",
+ "deal": "aluguel",
+ "type": "casa",
+ "name": "Casa Triplex",
+ "ordem": 9,
+ "status": "disponivel",
+ "temporada": "sim",
+ "title": {
+  "pt": "Casa triplex em condomínio, perto do centro (temporada)",
+  "en": "Triplex house in a gated complex near the centre (vacation rental)",
+  "es": "Casa tríplex en condominio, cerca del centro (temporada)",
+  "de": "Triplex-Haus in Wohnanlage nahe dem Zentrum (Ferienmiete)"
+ },
+ "loc": "Centro de Pipa",
+ "lat": -6.2286,
+ "lng": -35.049,
+ "price": 0,
+ "beds": 2,
+ "suites": 2,
+ "baths": 3,
+ "feats": [
+  "gated",
+  "ac",
+  "bbq",
+  "garden"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/IMG_8288-scaled.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/IMG_8281-scaled.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/IMG_8274-scaled.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/IMG_8249-scaled.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/IMG_8244-1-scaled.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "A 4 minutos a pé do centro de Pipa",
+   "Terraço coberto com churrasqueira"
+  ],
+  "en": [
+   "4 minutes' walk from the centre of Pipa",
+   "Covered rooftop terrace with barbecue"
+  ],
+  "es": [
+   "A 4 minutos a pie del centro de Pipa",
+   "Terraza cubierta con parrilla"
+  ],
+  "de": [
+   "4 Gehminuten ins Zentrum von Pipa",
+   "Überdachte Dachterrasse mit Grill"
+  ]
+ },
+ "desc": {
+  "pt": "Casa triplex em condomínio fechado cercado por jardins tropicais, a 200 metros da Avenida Baía dos Golfinhos, cerca de 4 minutos a pé do centro de Pipa.\n\nNo térreo, varanda, sala de estar, sala de jantar, cozinha equipada e lavabo. No primeiro andar, duas suítes climatizadas para até quatro pessoas. No pavimento superior, um terraço coberto com churrasqueira.",
+  "en": "A triplex house in a gated complex surrounded by tropical gardens, 200 metres from Avenida Baía dos Golfinhos, about 4 minutes' walk from the centre of Pipa.\n\nOn the ground floor: veranda, living room, dining room, equipped kitchen and guest toilet. On the first floor: two air-conditioned en-suite bedrooms for up to four guests. On the top floor: a covered terrace with a barbecue.",
+  "es": "Casa tríplex en un condominio cerrado rodeado de jardines tropicales, a 200 metros de la Avenida Baía dos Golfinhos, a unos 4 minutos a pie del centro de Pipa.\n\nEn la planta baja: balcón, sala de estar, comedor, cocina equipada y aseo. En el primer piso: dos suites climatizadas para hasta cuatro personas. En el piso superior: una terraza cubierta con parrilla.",
+  "de": "Triplex-Haus in einer geschlossenen Anlage mit tropischen Gärten, 200 m von der Avenida Baía dos Golfinhos und etwa 4 Gehminuten vom Zentrum Pipas.\n\nErdgeschoss: Veranda, Wohnzimmer, Esszimmer, ausgestattete Küche und Gäste-WC. Erster Stock: zwei klimatisierte Schlafzimmer mit eigenem Bad für bis zu vier Personen. Oben: überdachte Terrasse mit Grill."
+ },
+ "area": 0,
+ "lot": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-18",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

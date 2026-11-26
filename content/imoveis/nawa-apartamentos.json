@@ -1,0 +1,76 @@
+{
+ "slug": "nawa-apartamentos",
+ "ref": "LA-104",
+ "deal": "venda",
+ "type": "apartamento",
+ "name": "Nawa",
+ "ordem": 4,
+ "status": "novo",
+ "title": {
+  "pt": "Nawa: apartamentos prontos e mobiliados em Pipa",
+  "en": "Nawa: ready, furnished apartments in Pipa",
+  "es": "Nawa: departamentos listos y amueblados en Pipa",
+  "de": "Nawa: fertige, möblierte Wohnungen in Pipa"
+ },
+ "loc": "Pipa",
+ "lat": -6.2255,
+ "lng": -35.0505,
+ "price": 814060,
+ "beds": 2,
+ "area": 62,
+ "feats": [
+  "pool",
+  "furnished",
+  "gated"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/nawa-pipa-apartamentos-prontos-mobiliados-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "A partir de R$ 814.060 · 62 a 93 m²",
+   "Apenas 20 unidades, prontas para locação"
+  ],
+  "en": [
+   "From R$ 814,060 · 62 to 93 m²",
+   "Only 20 units, ready to rent out"
+  ],
+  "es": [
+   "Desde R$ 814.060 · 62 a 93 m²",
+   "Solo 20 unidades, listas para alquilar"
+  ],
+  "de": [
+   "Ab R$ 814.060 · 62 bis 93 m²",
+   "Nur 20 Einheiten, sofort vermietbar"
+  ]
+ },
+ "desc": {
+  "pt": "O Nawa é um empreendimento novo e totalmente finalizado, com apenas 20 unidades prontas para uso: mobiliadas, equipadas e decoradas, com a possibilidade de iniciar a locação desde o primeiro momento. As unidades têm dois quartos, de 62 m² a 93 m², varandas amplas e opções com terraço.\n\nO condomínio fica em meio à vegetação da Mata Atlântica, a poucos minutos de caminhada da praia, com piscina, espaços de convivência e áreas verdes.",
+  "en": "Nawa is a new, fully completed development with only 20 units ready to use: furnished, equipped and decorated, so renting out can start right away. The units have two bedrooms, from 62 m² to 93 m², large balconies and options with a terrace.\n\nThe community sits within Atlantic Forest vegetation, a few minutes' walk from the beach, with a pool, lounge areas and green spaces.",
+  "es": "Nawa es un proyecto nuevo y totalmente terminado, con solo 20 unidades listas para usar: amuebladas, equipadas y decoradas, con la posibilidad de alquilar desde el primer momento. Las unidades tienen dos dormitorios, de 62 m² a 93 m², balcones amplios y opciones con terraza.\n\nEl condominio está rodeado de vegetación de la Mata Atlántica, a pocos minutos a pie de la playa, con piscina, áreas de convivencia y zonas verdes.",
+  "de": "Nawa ist ein neues, vollständig fertiggestelltes Projekt mit nur 20 bezugsfertigen Einheiten: möbliert, ausgestattet und dekoriert, sodass die Vermietung sofort beginnen kann. Die Wohnungen haben zwei Schlafzimmer, 62 bis 93 m², große Balkone und teils eine Terrasse.\n\nDie Anlage liegt im Grün des Atlantischen Regenwalds, wenige Gehminuten vom Strand, mit Pool, Gemeinschaftsbereichen und Grünflächen."
+ },
+ "suites": 0,
+ "baths": 0,
+ "lot": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-23",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

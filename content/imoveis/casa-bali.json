@@ -1,0 +1,77 @@
+{
+ "slug": "casa-bali",
+ "ref": "LA-106",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa Bali",
+ "ordem": 6,
+ "status": "disponivel",
+ "title": {
+  "pt": "Casa Bali: vista panorâmica para o mar e a mata",
+  "en": "Casa Bali: panoramic view of the sea and forest",
+  "es": "Casa Bali: vista panorámica al mar y la selva",
+  "de": "Casa Bali: Panoramablick auf Meer und Wald"
+ },
+ "loc": "Pipa",
+ "lat": -6.2318,
+ "lng": -35.0525,
+ "price": 4200000,
+ "beds": 4,
+ "suites": 3,
+ "baths": 5,
+ "area": 305,
+ "lot": 9674,
+ "year": 2002,
+ "feats": [
+  "pool",
+  "garage",
+  "seaview",
+  "garden"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00001.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00002.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00003.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00005.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00007.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00008.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00009.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2023/08/venda-casa-bali-00010.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Projeto da arquiteta Luisa Charoy",
+   "Terreno de 9.673 m² em um dos pontos mais altos de Pipa"
+  ],
+  "en": [
+   "Designed by architect Luisa Charoy",
+   "9,673 m² of land on one of the highest points in Pipa"
+  ],
+  "es": [
+   "Proyecto de la arquitecta Luisa Charoy",
+   "Terreno de 9.673 m² en uno de los puntos más altos de Pipa"
+  ],
+  "de": [
+   "Entwurf der Architektin Luisa Charoy",
+   "9.673 m² Grundstück an einem der höchsten Punkte Pipas"
+  ]
+ },
+ "desc": {
+  "pt": "Casa projetada pela arquiteta Luisa Charoy, com vista panorâmica para o mar e a mata de Pipa. Construída em 2002 e renovada em 2018, com materiais nobres e madeiras tropicais: 305 m² de área construída, quatro quartos (três suítes), cinco banheiros, sala com jardim interno e varanda com vista 360 graus.\n\nO terreno tem 9.673,81 m², com piscina, garagem e jardim com irrigação automática; há ainda um terreno anexo com processo de usucapião em andamento.",
+  "en": "A house designed by architect Luisa Charoy, with a panoramic view of the sea and the forest of Pipa. Built in 2002 and renovated in 2018 with fine materials and tropical woods: 305 m² of built area, four bedrooms (three en suite), five bathrooms, a living room with an indoor garden and a veranda with a 360-degree view.\n\nThe plot covers 9,673.81 m², with a pool, garage and garden with automatic irrigation; an adjoining plot is going through an adverse-possession (usucapião) process.",
+  "es": "Casa diseñada por la arquitecta Luisa Charoy, con vista panorámica al mar y a la selva de Pipa. Construida en 2002 y renovada en 2018 con materiales nobles y maderas tropicales: 305 m² construidos, cuatro dormitorios (tres en suite), cinco baños, sala con jardín interior y balcón con vista de 360 grados.\n\nEl terreno tiene 9.673,81 m², con piscina, garaje y jardín con riego automático; además hay un terreno anexo con proceso de usucapión en curso.",
+  "de": "Ein Haus der Architektin Luisa Charoy, mit Panoramablick auf das Meer und den Wald von Pipa. Gebaut 2002, renoviert 2018, mit edlen Materialien und Tropenhölzern: 305 m² Wohnfläche, vier Schlafzimmer (drei mit eigenem Bad), fünf Bäder, Wohnzimmer mit Innengarten und Veranda mit Rundumblick.\n\nDas Grundstück misst 9.673,81 m², mit Pool, Garage und Garten mit automatischer Bewässerung; für ein angrenzendes Grundstück läuft ein Ersitzungsverfahren (usucapião)."
+ },
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-21",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

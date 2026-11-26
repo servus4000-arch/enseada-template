@@ -104,7 +104,7 @@
   $$('[data-swipe]').forEach(function (tr) {
     var media = tr.parentNode, n = tr.children.length, out = $('[data-count]', media), tick;
     if (n < 2) return;
-    var wake = function () { $$('img[data-src]', tr).forEach(function (im) { im.srcset = im.dataset.srcset; im.src = im.dataset.src; im.removeAttribute('data-src'); }); };
+    var wake = function () { $$('img[data-src]', tr).forEach(function (im) { if (im.dataset.srcset) im.srcset = im.dataset.srcset; im.src = im.dataset.src; im.removeAttribute('data-src'); }); };
     ['touchstart', 'mouseenter', 'focusin'].forEach(function (ev) { media.addEventListener(ev, wake, { once: true, passive: true }); });
     tr.addEventListener('scroll', function () {
       clearTimeout(tick);

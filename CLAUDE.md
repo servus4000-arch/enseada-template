@@ -54,6 +54,11 @@ Nach JEDER Änderung: bauen, prüfen (keine Fehlermeldung, Build-Meldung „Seit
 5. „Pipa“ steht ca. 200-mal fest (src/textos*.json, content/) (Ortsname ist nicht überall Variable) – bei einem anderen Ort alles durchsehen.
 6. Impressum/Datenschutz (LGPD) vom Kunden bzw. dessen Anwalt prüfen lassen.
 
+## Kunden-Demo Ludmila Abreu (Zweig `demo-ludmila`, Nov 2026)
+Inhalte von ludmilaabreu.com.br übernommen (11 Objekte, Über-mich, Kontakt, CRECI, 4 echte Kundenstimmen, 3 Blogartikel). Die Enseada-Beispiele liegen unverändert in `content/imoveis-exemplo/` und `content/blog-exemplo/`.
+Neue Vorlagen-Funktionen (nichts entfernt): Fotos dürfen volle Adressen (https://…) sein; `content/textos_cliente.json` überschreibt Vorlagentexte je Kunde; Zahlen in `stats` mit 0 werden ausgeblendet; Kundenstimme mit `"stars": 0` ohne Sterne; `condo: null` = Taxa unbekannt (Zeile ausgeblendet); `docBox: false` blendet den Dokumenten-Kasten aus; `noindex: true` sperrt alle Seiten für Suchmaschinen; `linkedin` in site.json.
+Offen: Artikeltexte nur auf Portugiesisch (EN/ES/DE zeigen PT); Koordinaten der Objekte sind Näherungswerte; Fotos werden von ihrer Seite geladen. Nicht ohne ihre Zustimmung öffentlich schalten.
+
 ## Datenformate (kurz)
 - `content/imoveis/<slug>.json` (Dateiname = slug): `slug, ref, deal` (venda/aluguel), `type` (casa/apartamento/terreno), `name, title{pt,en,es,de}, loc, lat, lng, price` (0 = auf Anfrage), `condo, iptu, beds, suites, baths, parking, area, lot, year, beach, status` (novo/disponivel/reservado), `date, imgs` (Fotonamen ohne .webp, erstes = Titelbild), `video, plan, feats, dist{beach,center,airport}, highlights{Sprache:[…]}, desc{Sprache}, ordem`; optional `feat, priceBefore, checks, temporada`. Beste Vorlage: eine vorhandene Datei kopieren.
 - `content/blog/<slug>.json`: `title, date, updated, author, img, cat, excerpt, body` (je Sprache). `content/seiten/*.json`: Inhalt der Ratgeberseiten, je Sprache.

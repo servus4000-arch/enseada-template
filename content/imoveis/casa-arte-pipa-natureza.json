@@ -1,0 +1,77 @@
+{
+ "slug": "casa-arte-pipa-natureza",
+ "ref": "LA-107",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa Arte",
+ "ordem": 7,
+ "status": "disponivel",
+ "title": {
+  "pt": "Casa Arte: renovada, com piscina, no Pipa Natureza",
+  "en": "Casa Arte: renovated, with pool, in Pipa Natureza",
+  "es": "Casa Arte: renovada, con piscina, en Pipa Natureza",
+  "de": "Casa Arte: renoviert, mit Pool, im Pipa Natureza"
+ },
+ "loc": "Pipa Natureza",
+ "lat": -6.2192,
+ "lng": -35.0548,
+ "price": 900000,
+ "beds": 2,
+ "suites": 1,
+ "baths": 2,
+ "area": 100,
+ "lot": 450,
+ "feats": [
+  "pool",
+  "furnished",
+  "gated",
+  "garden"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/2-DJI_0416.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/5-DJI_0422.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/12-IMG_8533.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/16-IMG_8539.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/19-IMG_8546.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/20-IMG_8547.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/IMG_1099.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2025/11/IMG_1111.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Trilha privada até a Praia do Madeiro",
+   "Mobiliada, com possibilidade de ampliação"
+  ],
+  "en": [
+   "Private trail to Praia do Madeiro",
+   "Furnished, with room to extend"
+  ],
+  "es": [
+   "Sendero privado hasta la Praia do Madeiro",
+   "Amueblada, con posibilidad de ampliación"
+  ],
+  "de": [
+   "Privater Pfad zur Praia do Madeiro",
+   "Möbliert, Erweiterung möglich"
+  ]
+ },
+ "desc": {
+  "pt": "A Casa Arte, totalmente renovada, fica no Condomínio Pipa Natureza, ao lado da Praia do Madeiro, com trilha privada em meio a uma grande reserva preservada que leva até a entrada da praia.\n\nTerreno de 450 m² e 100 m² de área construída, com possibilidade de ampliação: dois quartos, sendo uma suíte, sala integrada com cozinha americana, banheiro social, varanda, jardim e piscina privativa. Mobiliada e pronta para morar ou para locação por temporada.",
+  "en": "Casa Arte, fully renovated, is in the Pipa Natureza community next to Praia do Madeiro, with a private trail through a large preserved reserve that leads to the beach entrance.\n\n450 m² of land and 100 m² of built area, with room to extend: two bedrooms, one en suite, a living room open to the kitchen, a guest bathroom, veranda, garden and private pool. Furnished and ready to live in or rent out to vacation guests.",
+  "es": "La Casa Arte, totalmente renovada, está en el condominio Pipa Natureza, junto a la Praia do Madeiro, con un sendero privado por una gran reserva preservada que lleva hasta la entrada de la playa.\n\nTerreno de 450 m² y 100 m² construidos, con posibilidad de ampliación: dos dormitorios, uno en suite, sala integrada con cocina americana, baño social, balcón, jardín y piscina privada. Amueblada y lista para vivir o alquilar por temporada.",
+  "de": "Die komplett renovierte Casa Arte liegt in der Anlage Pipa Natureza neben der Praia do Madeiro; ein privater Pfad führt durch ein großes Schutzgebiet bis zum Strandzugang.\n\n450 m² Grundstück und 100 m² Wohnfläche, erweiterbar: zwei Schlafzimmer, eines mit eigenem Bad, Wohnraum mit offener Küche, Gästebad, Veranda, Garten und eigener Pool. Möbliert und bezugsfertig, zum Wohnen oder zur Ferienvermietung."
+ },
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-20",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

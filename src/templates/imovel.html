@@ -85,7 +85,7 @@
         <div class="prose"><p>{{ paras[0] }}</p>{% if paras | length > 1 %}<details class="readmore"><summary>{{ t.readMore }}</summary>{% for para in paras[1:] %}<p>{{ para }}</p>{% endfor %}</details>{% endif %}</div>
       </section>
 
-      {% if l.deal == 'venda' %}
+      {% if l.deal == 'venda' and site.get('docBox', true) %}
       <section class="block mk">
         <h3>{{ t.mkH }}</h3>
         {% if l.checks.matricula or l.checks.debts %}
@@ -108,7 +108,7 @@
           <div><dt>{{ t.dType }}</dt><dd>{{ t['t_' ~ l.type] }}</dd></div>
           {% if l.lot %}<div><dt>{{ t.lotCap }}</dt><dd>{{ nf(l.lot) }} m²</dd></div>{% endif %}
           {% if l.year %}<div><dt>{{ t.dYear }}</dt><dd>{{ l.year }}</dd></div>{% endif %}
-          <div><dt>{{ t.dCondo }}</dt><dd>{% if l.condo %}<span data-brl="{{ l.condo | int }}">{{ money(l.condo) }}</span>{{ t.perMonth }}{% else %}{{ t.none }}{% endif %}</dd></div>
+          {% if l.condoKnown %}<div><dt>{{ t.dCondo }}</dt><dd>{% if l.condo %}<span data-brl="{{ l.condo | int }}">{{ money(l.condo) }}</span>{{ t.perMonth }}{% else %}{{ t.none }}{% endif %}</dd></div>{% endif %}
           {% if l.iptu %}<div><dt>{{ t.dIptu }}</dt><dd><span data-brl="{{ l.iptu | int }}">{{ money(l.iptu) }}</span>{{ t.perYear }}</dd></div>{% endif %}
         </dl>
       </section>

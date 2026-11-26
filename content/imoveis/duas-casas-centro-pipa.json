@@ -1,0 +1,74 @@
+{
+ "slug": "duas-casas-centro-pipa",
+ "ref": "LA-103",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Duas Casas no Centro",
+ "ordem": 3,
+ "status": "disponivel",
+ "title": {
+  "pt": "Duas casas independentes no centro de Pipa",
+  "en": "Two independent houses in central Pipa",
+  "es": "Dos casas independientes en el centro de Pipa",
+  "de": "Zwei unabhängige Häuser im Zentrum von Pipa"
+ },
+ "loc": "Centro de Pipa",
+ "lat": -6.2292,
+ "lng": -35.0478,
+ "price": 950000,
+ "beds": 4,
+ "suites": 4,
+ "baths": 4,
+ "area": 140,
+ "lot": 479,
+ "year": 2015,
+ "feats": [
+  "garden"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/duas-casas-a-venda-centro-pipa-ludmila-abreu-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Duas casas de 70 m², cada uma com 2 suítes",
+   "Rua dos Saguis, a passos do centro"
+  ],
+  "en": [
+   "Two 70 m² houses, each with 2 en-suite bedrooms",
+   "Rua dos Saguis, steps from the centre"
+  ],
+  "es": [
+   "Dos casas de 70 m², cada una con 2 suites",
+   "Rua dos Saguis, a pasos del centro"
+  ],
+  "de": [
+   "Zwei Häuser à 70 m², je 2 Zimmer mit Bad",
+   "Rua dos Saguis, wenige Schritte vom Zentrum"
+  ]
+ },
+ "desc": {
+  "pt": "Na Rua dos Saguis, em uma área residencial a poucos passos do centro da Vila de Pipa, o terreno de 478,93 m² reúne duas casas independentes de cerca de 70 m² cada, construídas em 2015. Cada casa tem varanda, sala integrada à cozinha aberta e duas suítes com varanda.\n\nAmplo jardim, pequeno quintal e muros próprios; as casas estão em bom estado, com manutenção frequente, e são vendidas sem mobília. Uma pode servir de moradia enquanto a outra gera renda com locação.",
+  "en": "On Rua dos Saguis, in a residential street a few steps from the centre of Pipa village, the 478.93 m² plot holds two independent houses of about 70 m² each, built in 2015. Each house has a veranda, a living room open to the kitchen and two en-suite bedrooms with balconies.\n\nThere is a large garden, a small backyard and its own walls; the houses are well kept, regularly maintained and sold unfurnished. One can be a home while the other earns rental income.",
+  "es": "En la Rua dos Saguis, en una zona residencial a pocos pasos del centro de la Vila de Pipa, el terreno de 478,93 m² reúne dos casas independientes de unos 70 m² cada una, construidas en 2015. Cada casa tiene balcón, sala integrada con la cocina abierta y dos suites con balcón.\n\nAmplio jardín, pequeño patio y muros propios; las casas están en buen estado, con mantenimiento frecuente, y se venden sin muebles. Una puede ser vivienda mientras la otra genera renta con alquiler.",
+  "de": "In der Rua dos Saguis, einer Wohnstraße wenige Schritte vom Ortskern von Pipa, stehen auf 478,93 m² Grund zwei unabhängige Häuser mit je etwa 70 m², gebaut 2015. Jedes Haus hat Veranda, Wohnraum mit offener Küche und zwei Schlafzimmer mit Bad und Balkon.\n\nGroßer Garten, kleiner Hof und eigene Mauern; die Häuser sind gepflegt, werden regelmäßig gewartet und unmöbliert verkauft. Eines kann man selbst bewohnen, das andere vermieten."
+ },
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-24",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "terreno-1800m-pipa-natureza",
+ "ref": "LA-302",
+ "deal": "venda",
+ "type": "terreno",
+ "name": "Terreno 1.800 m² Pipa Natureza",
+ "ordem": 11,
+ "status": "disponivel",
+ "title": {
+  "pt": "Terreno de 1.800 m² de frente para a Mata Atlântica",
+  "en": "1,800 m² plot facing the Atlantic Forest",
+  "es": "Terreno de 1.800 m² frente a la Mata Atlántica",
+  "de": "Grundstück mit 1.800 m² vor dem Atlantischen Regenwald"
+ },
+ "loc": "Pipa Natureza",
+ "lat": -6.217,
+ "lng": -35.058,
+ "price": 2700000,
+ "lot": 1800,
+ "feats": [
+  "gated"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/terreno-1800-m2-pipa-natureza-foto-01.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/Terreno_Pipa_Natureza_1800-1.png",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/terreno-1800-m2-pipa-natureza-foto-02.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/terreno-1800-m2-pipa-natureza-foto-03.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/terreno-1800-m2-pipa-natureza-foto-04.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/09/terreno-1800-m2-pipa-natureza-foto-05.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Frente definitiva para a Mata Atlântica",
+   "Um dos maiores terrenos do Pipa Natureza"
+  ],
+  "en": [
+   "Permanent frontage onto the Atlantic Forest",
+   "One of the largest plots in Pipa Natureza"
+  ],
+  "es": [
+   "Frente definitivo a la Mata Atlántica",
+   "Uno de los mayores terrenos de Pipa Natureza"
+  ],
+  "de": [
+   "Dauerhaft unverbaubarer Blick auf den Regenwald",
+   "Eines der größten Grundstücke im Pipa Natureza"
+  ]
+ },
+ "desc": {
+  "pt": "Com 1.800 m², é um dos maiores terrenos disponíveis no Pipa Natureza, no final da rua da Casa Fantástica, com frente definitiva para a Mata Atlântica preservada.\n\nO tamanho permite jardins amplos, piscina, áreas de lazer e uma arquitetura exclusiva, com muita privacidade. Próximo à Praia do Madeiro.",
+  "en": "At 1,800 m², this is one of the largest plots available in Pipa Natureza, at the end of the street of Casa Fantástica, with permanent frontage onto the preserved Atlantic Forest.\n\nIts size allows for large gardens, a pool, leisure areas and truly individual architecture, with plenty of privacy. Close to Praia do Madeiro.",
+  "es": "Con 1.800 m², es uno de los mayores terrenos disponibles en Pipa Natureza, al final de la calle de la Casa Fantástica, con frente definitivo a la Mata Atlántica preservada.\n\nSu tamaño permite jardines amplios, piscina, áreas de ocio y una arquitectura exclusiva, con mucha privacidad. Cerca de la Praia do Madeiro.",
+  "de": "Mit 1.800 m² eines der größten verfügbaren Grundstücke im Pipa Natureza, am Ende der Straße der Casa Fantástica, mit dauerhaft freiem Blick auf den geschützten Atlantischen Regenwald.\n\nDie Größe erlaubt weitläufige Gärten, Pool, Freizeitflächen und eine wirklich eigene Architektur, mit viel Privatsphäre. Nahe der Praia do Madeiro."
+ },
+ "beds": 0,
+ "suites": 0,
+ "baths": 0,
+ "area": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-16",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

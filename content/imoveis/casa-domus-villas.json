@@ -1,0 +1,77 @@
+{
+ "slug": "casa-domus-villas",
+ "ref": "LA-102",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa Domus Villas",
+ "ordem": 2,
+ "status": "novo",
+ "title": {
+  "pt": "Casa de 246 m² com 3 quartos no Domus Villas",
+  "en": "246 m² three-bedroom house at Domus Villas",
+  "es": "Casa de 246 m² con 3 dormitorios en Domus Villas",
+  "de": "Haus mit 246 m² und 3 Schlafzimmern im Domus Villas"
+ },
+ "loc": "Praia do Amor",
+ "lat": -6.2335,
+ "lng": -35.0465,
+ "price": 1750000,
+ "beds": 3,
+ "area": 246,
+ "beach": 500,
+ "feats": [
+  "pool",
+  "furnished",
+  "gated",
+  "deed"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/Domus_Villa_Pipa-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Condomínio com piscina sinuosa de 300 m",
+   "Mobiliada e escriturada"
+  ],
+  "en": [
+   "Community with a 300 m winding pool",
+   "Furnished, with title deed"
+  ],
+  "es": [
+   "Condominio con piscina sinuosa de 300 m",
+   "Amueblada y escriturada"
+  ],
+  "de": [
+   "Anlage mit 300 m langem Pool",
+   "Möbliert, mit Eigentumsurkunde"
+  ]
+ },
+ "desc": {
+  "pt": "Casa de 246 m² no Condomínio Domus Villas, com três quartos e uma ampla varanda com vista para o jardim e a piscina. O imóvel é mobiliado e escriturado.\n\nO Domus Villas segue o conceito de condo-hotel: privacidade de casa com serviços de hospedagem. Tem cerca de 10 mil m² de jardim tropical, uma piscina sinuosa de aproximadamente 300 metros, recepção 24 horas, estacionamento e Wi-Fi. Fica a cerca de 500 metros da Praia do Amor e 1 km do centro de Pipa.",
+  "en": "A 246 m² house in the Domus Villas community, with three bedrooms and a large veranda overlooking the garden and pool. It comes furnished and with a registered title deed.\n\nDomus Villas follows a condo-hotel concept: the privacy of a house with hotel services. It has about 10,000 m² of tropical garden, a winding pool of roughly 300 metres, 24-hour reception, parking and Wi-Fi. It is about 500 metres from Praia do Amor and 1 km from the centre of Pipa.",
+  "es": "Casa de 246 m² en el condominio Domus Villas, con tres dormitorios y un amplio balcón con vista al jardín y a la piscina. Se vende amueblada y escriturada.\n\nDomus Villas sigue el concepto de condo-hotel: la privacidad de una casa con servicios de hospedaje. Tiene unos 10.000 m² de jardín tropical, una piscina sinuosa de unos 300 metros, recepción 24 horas, estacionamiento y Wi-Fi. Está a unos 500 metros de la Praia do Amor y a 1 km del centro de Pipa.",
+  "de": "Haus mit 246 m² in der Anlage Domus Villas, mit drei Schlafzimmern und großer Veranda mit Blick auf Garten und Pool. Es wird möbliert und mit eingetragener Eigentumsurkunde verkauft.\n\nDomus Villas folgt dem Condo-Hotel-Prinzip: die Privatsphäre eines Hauses mit Hotelservice. Rund 10.000 m² tropischer Garten, ein etwa 300 m langer, geschwungener Pool, Rezeption rund um die Uhr, Parkplatz und WLAN. Etwa 500 m zur Praia do Amor und 1 km ins Zentrum von Pipa."
+ },
+ "suites": 0,
+ "baths": 0,
+ "lot": 0,
+ "year": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-25",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "casa-rua-dos-marlins",
+ "ref": "LA-108",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa Rústica",
+ "ordem": 8,
+ "status": "novo",
+ "title": {
+  "pt": "Casa rústica na Rua dos Marlins, com escritura",
+  "en": "Rustic house on Rua dos Marlins, with title deed",
+  "es": "Casa rústica en la Rua dos Marlins, con escritura",
+  "de": "Rustikales Haus in der Rua dos Marlins, mit Urkunde"
+ },
+ "loc": "Pipa",
+ "lat": -6.2262,
+ "lng": -35.0532,
+ "price": 380000,
+ "area": 65,
+ "lot": 204,
+ "feats": [
+  "deed",
+  "garden"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-rustica-venda-rua-dos-marlins-pipa-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Escritura pública registrada",
+   "Região residencial e tranquila"
+  ],
+  "en": [
+   "Registered public title deed",
+   "Quiet residential area"
+  ],
+  "es": [
+   "Escritura pública registrada",
+   "Zona residencial y tranquila"
+  ],
+  "de": [
+   "Eingetragene notarielle Urkunde",
+   "Ruhige Wohngegend"
+  ]
+ },
+ "desc": {
+  "pt": "Casa de estilo rústico na Rua dos Marlins, em uma região tranquila e predominantemente residencial de Pipa, próxima à natureza e longe da agitação da vila. São cerca de 65 m² de área construída em um terreno de 204 m², com espaço externo.\n\nO imóvel possui escritura pública devidamente registrada. Uma opção acessível para morar, aproveitar temporadas ou começar um patrimônio no litoral.",
+  "en": "A rustic-style house on Rua dos Marlins, in a quiet, mainly residential part of Pipa, close to nature and away from the bustle of the village. About 65 m² of built area on a 204 m² plot, with outdoor space.\n\nThe property has a duly registered public title deed. An affordable option to live in, spend the season or start building assets on the coast.",
+  "es": "Casa de estilo rústico en la Rua dos Marlins, en una zona tranquila y principalmente residencial de Pipa, cerca de la naturaleza y lejos del bullicio de la vila. Unos 65 m² construidos en un terreno de 204 m², con espacio exterior.\n\nEl inmueble tiene escritura pública debidamente registrada. Una opción accesible para vivir, pasar temporadas o empezar un patrimonio en la costa.",
+  "de": "Ein Haus im rustikalen Stil in der Rua dos Marlins, in einem ruhigen, überwiegend von Wohnhäusern geprägten Teil Pipas, nah an der Natur und abseits vom Trubel im Ort. Rund 65 m² Wohnfläche auf 204 m² Grund, mit Außenbereich.\n\nDas Haus hat eine ordnungsgemäß eingetragene notarielle Urkunde. Ein günstiger Einstieg: zum Wohnen, für die Saison oder als erstes Eigentum an der Küste."
+ },
+ "beds": 0,
+ "suites": 0,
+ "baths": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-19",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

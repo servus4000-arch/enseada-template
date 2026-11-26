@@ -121,8 +121,14 @@ def tri(v):
 
 
 def ik(k):
-    """Dateiname eines Fotos ohne Ordner und Endung."""
+    """Dateiname eines Fotos ohne Ordner und Endung. Volle Adressen (http…) bleiben unverändert (Fotos von fremder Seite)."""
+    if str(k).startswith(('http://', 'https://')):
+        return str(k)
     return slug(os.path.splitext(os.path.basename(str(k)))[0])
+
+
+def isurl(k):
+    return str(k).startswith(('http://', 'https://'))
 
 
 # ---------- 1 Inhalte ----------
@@ -135,6 +141,8 @@ T = json.loads(rd('src/textos.json'))
 T.update(json.loads(rd('src/textos_neu.json')))
 V2 = json.loads(rd('src/textos_v2.json'))
 T.update(V2)
+if os.path.exists('content/textos_cliente.json'):   # Texte eines Kunden überschreiben die Vorlagentexte (optional)
+    T.update(json.loads(rd('content/textos_cliente.json')))
 paises = json.loads(rd('content/paises.json'))
 HERO = (site.get('media') or {}).get('hero') or '02'
 
@@ -144,6 +152,7 @@ for l in listings:
     _p = l.get('price')
     l['por'] = not (isinstance(_p, (int, float)) and _p > 0)   # Preis auf Anfrage / 0 / fehlt
     l['price'] = 0 if l['por'] else _p
+    l['condoKnown'] = l.get('condo', 0) is not None   # condo: null = Taxa unbekannt (Zeile wird ausgeblendet)
     for k in ('price', 'beds', 'baths', 'area', 'lot', 'year', 'beach', 'suites', 'parking', 'condo', 'iptu'):
         l[k] = l.get(k) or 0
     l['imgs'] = [ik(x) for x in (l.get('imgs') or [HERO])]
@@ -344,6 +353,12 @@ def make_ctx(lang, route):
     def pic(k, sizes='100vw', alt='', cls='', eager=False, defer=False):
         k = ik(k)
         dm = dims.get(k, (1400, 933))
+        if isurl(k):   # Foto liegt auf fremder Seite: direkt einbinden, ohne Größenvarianten
+            extra = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
+            c = f' class="{cls}"' if cls else ''
+            if defer:
+                return Markup(f'<img{c} data-src="{e(k)}" sizes="{sizes}" width="{dm[0]}" height="{dm[1]}" alt="{e(alt)}" decoding="async">')
+            return Markup(f'<img{c} src="{e(k)}" sizes="{sizes}" width="{dm[0]}" height="{dm[1]}" alt="{e(alt)}" {extra}>')
         src = f'{BASE}img/{k}-s.webp' if not eager else f'{BASE}img/{k}.webp'
         ss = f'{BASE}img/{k}-xs.webp 480w, {BASE}img/{k}-s.webp 760w, {BASE}img/{k}.webp 1400w'
         extra = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
@@ -390,7 +405,7 @@ def make_ctx(lang, route):
                 plural=plural, wa=wa, facts=facts, icon=icon, wa_icon=wa_icon, stars=stars, nf=lambda n, d=0: nf(n, lang, d),
                 site=site, taxes=taxes, paises=paises, v2={k: t[k] for k in V2}, pages=pages, listings=listings, posts=posts, locs=locs, langs=LANGS, base=BASE, origin=ORIGIN,
                 alt_url=lambda lg: BASE + path(route, lg), abs=lambda r, lg=None: ORIGIN + BASE + path(r, lg or lang),
-                img=lambda k, s='': f'{BASE}img/{ik(k)}{s}.webp', imgabs=lambda k: f'{ORIGIN}{BASE}img/{ik(k)}.webp',
+                img=lambda k, s='': ik(k) if isurl(k) else f'{BASE}img/{ik(k)}{s}.webp', imgabs=lambda k: ik(k) if isurl(k) else f'{ORIGIN}{BASE}img/{ik(k)}.webp',
                 year=datetime.date.today().year, demo=bool(site.get('demoNote')))
 
 

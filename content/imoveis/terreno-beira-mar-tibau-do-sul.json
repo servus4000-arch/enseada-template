@@ -1,0 +1,71 @@
+{
+ "slug": "terreno-beira-mar-tibau-do-sul",
+ "ref": "LA-301",
+ "deal": "venda",
+ "type": "terreno",
+ "name": "Terreno Beira-Mar Tibau",
+ "ordem": 10,
+ "status": "novo",
+ "title": {
+  "pt": "Terreno de 2.704 m² à beira-mar em Tibau do Sul",
+  "en": "2,704 m² oceanfront plot in Tibau do Sul",
+  "es": "Terreno de 2.704 m² frente al mar en Tibau do Sul",
+  "de": "Grundstück mit 2.704 m² direkt am Meer in Tibau do Sul"
+ },
+ "loc": "Tibau do Sul",
+ "lat": -6.1885,
+ "lng": -35.087,
+ "price": 0,
+ "lot": 2704,
+ "feats": [
+  "seaview"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/terreno-beira-mar-vista-oceano-tibau-do-sul-1.jpeg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/terreno-beira-mar-vista-oceano-tibau-do-sul-2.jpeg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/terreno-beira-mar-vista-oceano-tibau-do-sul-3.jpeg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/terreno-beira-mar-vista-oceano-tibau-do-sul-4.jpeg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/terreno-beira-mar-vista-oceano-tibau-do-sul-5.png"
+ ],
+ "highlights": {
+  "pt": [
+   "R$ 3.000 por m²",
+   "Vista permanente para o mar, no alto da falésia"
+  ],
+  "en": [
+   "R$ 3,000 per m²",
+   "Permanent sea view, on top of the cliff"
+  ],
+  "es": [
+   "R$ 3.000 por m²",
+   "Vista permanente al mar, en lo alto del acantilado"
+  ],
+  "de": [
+   "R$ 3.000 pro m²",
+   "Dauerhafter Meerblick, oben auf der Klippe"
+  ]
+ },
+ "desc": {
+  "pt": "Área de 2.704 m² de frente para o oceano, no alto da falésia, na sede de Tibau do Sul, entre a Lagoa Guaraíras e o mar, a cerca de 400 metros do encontro da lagoa com o oceano e 7 km da Praia da Pipa. A faixa de preservação da orla nos fundos protege a vista.\n\nO terreno está no perímetro urbano, com acesso direto pela rua. O estudo de implantação apresenta a possibilidade de divisão em até seis lotes, ou dois terrenos maiores para projetos residenciais de alto padrão.",
+  "en": "A 2,704 m² oceanfront area on top of the cliff in the town of Tibau do Sul, between the Guaraíras lagoon and the sea, about 400 metres from where the lagoon meets the ocean and 7 km from Praia da Pipa. The protected shoreline strip at the back keeps the view open.\n\nThe plot lies within the urban perimeter, with direct street access. The site study shows it can be split into up to six lots, or two larger plots for high-end homes.",
+  "es": "Área de 2.704 m² frente al océano, en lo alto del acantilado, en la sede de Tibau do Sul, entre la Laguna Guaraíras y el mar, a unos 400 metros del encuentro de la laguna con el océano y a 7 km de la Praia da Pipa. La franja de preservación costera al fondo protege la vista.\n\nEl terreno está dentro del perímetro urbano, con acceso directo desde la calle. El estudio de implantación prevé la posibilidad de dividirlo en hasta seis lotes, o en dos terrenos mayores para proyectos residenciales de alto nivel.",
+  "de": "2.704 m² direkt am Meer, oben auf der Klippe im Ort Tibau do Sul, zwischen der Lagune Guaraíras und dem Ozean, etwa 400 m von der Lagunenmündung und 7 km von der Praia da Pipa. Der Schutzstreifen am Ufer hinter dem Grundstück hält den Blick frei.\n\nDas Grundstück liegt im Stadtgebiet und ist direkt von der Straße erreichbar. Laut Bebauungsstudie ist eine Teilung in bis zu sechs Parzellen möglich, oder in zwei größere für hochwertige Wohnhäuser."
+ },
+ "beds": 0,
+ "suites": 0,
+ "baths": 0,
+ "area": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-17",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

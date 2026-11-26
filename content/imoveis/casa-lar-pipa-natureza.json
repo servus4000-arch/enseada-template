@@ -1,0 +1,76 @@
+{
+ "slug": "casa-lar-pipa-natureza",
+ "ref": "LA-101",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa Lar",
+ "ordem": 1,
+ "status": "novo",
+ "title": {
+  "pt": "Casa Lar no Pipa Natureza, com piscina e jacuzzi",
+  "en": "Casa Lar in Pipa Natureza, with pool and jacuzzi",
+  "es": "Casa Lar en Pipa Natureza, con piscina y jacuzzi",
+  "de": "Casa Lar im Pipa Natureza, mit Pool und Jacuzzi"
+ },
+ "loc": "Pipa Natureza",
+ "lat": -6.2185,
+ "lng": -35.0555,
+ "price": 2000000,
+ "beds": 3,
+ "suites": 1,
+ "baths": 2,
+ "area": 243,
+ "lot": 600,
+ "feats": [
+  "pool",
+  "furnished",
+  "gated"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/11/casa-lar-pipa-natureza-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Piscina com jacuzzi e academia particular",
+   "Completamente mobiliada"
+  ],
+  "en": [
+   "Pool with jacuzzi and private gym",
+   "Fully furnished"
+  ],
+  "es": [
+   "Piscina con jacuzzi y gimnasio privado",
+   "Totalmente amueblada"
+  ],
+  "de": [
+   "Pool mit Jacuzzi und eigenem Fitnessraum",
+   "Komplett möbliert"
+  ]
+ },
+ "desc": {
+  "pt": "A Casa Lar fica no Condomínio Pipa Natureza, cercada pela natureza, com segurança e fácil acesso à Praia do Madeiro. São 600 m² de terreno e 243,11 m² de área construída: três quartos, sendo uma suíte, dois closets, banheiro social, sala de jantar, cozinha, despensa e área de serviço.\n\nNa área externa ficam a piscina com jacuzzi, a varanda ampliada, academia particular, canil e banheiro externo. A casa está completamente mobiliada e serve como residência principal, segunda moradia ou para locação por temporada, conforme as regras do condomínio.",
+  "en": "Casa Lar is in the Pipa Natureza gated community, surrounded by nature, with security and easy access to Praia do Madeiro. It has 600 m² of land and 243.11 m² of built area: three bedrooms, one of them en suite, two walk-in closets, a guest bathroom, dining room, kitchen, pantry and laundry.\n\nOutside are the pool with jacuzzi, an extended veranda, a private gym, a dog kennel and an outdoor bathroom. The house is fully furnished and works as a main home, a second home or a vacation rental, subject to the community rules.",
+  "es": "La Casa Lar está en el condominio Pipa Natureza, rodeada de naturaleza, con seguridad y fácil acceso a la Praia do Madeiro. Tiene 600 m² de terreno y 243,11 m² construidos: tres dormitorios, uno en suite, dos vestidores, baño social, comedor, cocina, despensa y lavadero.\n\nAfuera están la piscina con jacuzzi, el balcón ampliado, un gimnasio privado, caseta para perros y un baño exterior. La casa está totalmente amueblada y sirve como vivienda principal, segunda residencia o alquiler de temporada, según las reglas del condominio.",
+  "de": "Die Casa Lar liegt in der Wohnanlage Pipa Natureza, mitten in der Natur, mit Sicherheitsdienst und kurzem Weg zur Praia do Madeiro. 600 m² Grundstück und 243,11 m² Wohnfläche: drei Schlafzimmer, davon eines mit eigenem Bad, zwei Ankleiden, Gästebad, Esszimmer, Küche, Speisekammer und Hauswirtschaftsraum.\n\nDraußen: Pool mit Jacuzzi, erweiterte Veranda, eigener Fitnessraum, Hundezwinger und Außenbad. Das Haus ist komplett möbliert und eignet sich als Hauptwohnsitz, Zweitwohnsitz oder zur Ferienvermietung, je nach Regeln der Anlage."
+ },
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-26",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

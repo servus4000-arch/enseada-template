@@ -1,0 +1,74 @@
+{
+ "slug": "casa-cub-pipa-natureza",
+ "ref": "LA-105",
+ "deal": "venda",
+ "type": "casa",
+ "name": "Casa CUB",
+ "ordem": 5,
+ "status": "disponivel",
+ "title": {
+  "pt": "Casa CUB: arquitetura contemporânea no Pipa Natureza",
+  "en": "Casa CUB: contemporary architecture in Pipa Natureza",
+  "es": "Casa CUB: arquitectura contemporánea en Pipa Natureza",
+  "de": "Casa CUB: zeitgenössische Architektur im Pipa Natureza"
+ },
+ "loc": "Pipa Natureza",
+ "lat": -6.2178,
+ "lng": -35.0568,
+ "price": 1800000,
+ "feats": [
+  "gated"
+ ],
+ "imgs": [
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-1.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-2.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-3.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-4.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-5.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-6.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-7.jpg",
+  "https://ludmilaabreu.com.br/wp-content/uploads/2026/01/casa-cub-praia-da-pipa-8.jpg"
+ ],
+ "highlights": {
+  "pt": [
+   "Arquitetura contemporânea e autoral",
+   "Condomínio com portaria e controle de acesso"
+  ],
+  "en": [
+   "Contemporary, signature architecture",
+   "Gated community with access control"
+  ],
+  "es": [
+   "Arquitectura contemporánea y de autor",
+   "Condominio con portería y control de acceso"
+  ],
+  "de": [
+   "Zeitgenössische Architektur mit eigener Handschrift",
+   "Anlage mit Pforte und Zugangskontrolle"
+  ]
+ },
+ "desc": {
+  "pt": "No Condomínio Pipa Natureza, a Casa CUB se destaca pela arquitetura contemporânea: linhas retas, volumes bem definidos e uma estética minimalista que remete à forma de um cubo. O projeto valoriza a luz natural, a ventilação cruzada e a integração entre ambientes internos e a área externa.\n\nO Pipa Natureza reúne casas de alto padrão em meio à natureza, com ruas planejadas, portaria e controle de acesso. Indicada para moradia, segunda residência ou investimento.",
+  "en": "In the Pipa Natureza community, Casa CUB stands out for its contemporary architecture: straight lines, clearly defined volumes and a minimalist look inspired by a cube. The design makes the most of natural light, cross-ventilation and the link between the interior and the outdoor area.\n\nPipa Natureza brings together high-end homes in a natural setting, with planned streets, a gatehouse and access control. Suited to living, a second home or investment.",
+  "es": "En el condominio Pipa Natureza, la Casa CUB destaca por su arquitectura contemporánea: líneas rectas, volúmenes bien definidos y una estética minimalista que recuerda a un cubo. El proyecto aprovecha la luz natural, la ventilación cruzada y la integración entre el interior y el área exterior.\n\nPipa Natureza reúne casas de alto nivel en plena naturaleza, con calles planificadas, portería y control de acceso. Ideal para vivir, como segunda residencia o como inversión.",
+  "de": "In der Anlage Pipa Natureza fällt die Casa CUB durch ihre zeitgenössische Architektur auf: gerade Linien, klare Baukörper und eine minimalistische Form, die an einen Würfel erinnert. Der Entwurf setzt auf Tageslicht, Querlüftung und den fließenden Übergang zwischen Innenräumen und Außenbereich.\n\nPipa Natureza vereint hochwertige Häuser in der Natur, mit geplanten Straßen, Pforte und Zugangskontrolle. Geeignet zum Wohnen, als Zweitwohnsitz oder als Anlage."
+ },
+ "beds": 0,
+ "suites": 0,
+ "baths": 0,
+ "area": 0,
+ "lot": 0,
+ "year": 0,
+ "beach": 0,
+ "parking": 0,
+ "condo": null,
+ "iptu": 0,
+ "video": "",
+ "plan": "",
+ "date": "2026-11-22",
+ "dist": {
+  "beach": "",
+  "center": "",
+  "airport": "~1 h 30"
+ }
+}

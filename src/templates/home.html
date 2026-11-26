@@ -35,9 +35,9 @@
       </div>
     </form>
     <ul class="trust">
-      <li><b>{{ site.stats.sold }}</b> <span>{{ t.trSold }}</span></li>
-      <li><b>{{ site.stats.years }}</b> <span>{{ t.stYears }}</span></li>
-      <li><b>{{ nf(site.stats.rating, 1) }}</b> <span>{{ t.trRating }}</span></li>
+      {% if site.stats.sold %}<li><b>{{ site.stats.sold }}</b> <span>{{ t.trSold }}</span></li>{% endif %}
+      {% if site.stats.years %}<li><b>{{ site.stats.years }}</b> <span>{{ t.stYears }}</span></li>{% endif %}
+      {% if site.stats.rating %}<li><b>{{ nf(site.stats.rating, 1) }}</b> <span>{{ t.trRating }}</span></li>{% endif %}
     </ul>
   </div></div>
 </section>
@@ -95,12 +95,12 @@
       <div>
         <h2>{{ t.whyH }}</h2>
         <p>{{ t.whyP }}</p>
-        <dl class="figs">
-          <div><dt>{{ site.stats.sold }}</dt><dd>{{ t.stSold }}</dd></div>
-          <div><dt>{{ site.stats.years }}</dt><dd>{{ t.stYears }}</dd></div>
-          <div><dt>{{ site.stats.countries }}</dt><dd>{{ t.stCountries }}</dd></div>
-          <div><dt>{{ nf(site.stats.rating, 1) }}</dt><dd>{{ t.stRating }} ({{ site.stats.reviews }})</dd></div>
-        </dl>
+        {% if site.stats.sold or site.stats.years or site.stats.countries or site.stats.rating %}<dl class="figs">
+          {% if site.stats.sold %}<div><dt>{{ site.stats.sold }}</dt><dd>{{ t.stSold }}</dd></div>{% endif %}
+          {% if site.stats.years %}<div><dt>{{ site.stats.years }}</dt><dd>{{ t.stYears }}</dd></div>{% endif %}
+          {% if site.stats.countries %}<div><dt>{{ site.stats.countries }}</dt><dd>{{ t.stCountries }}</dd></div>{% endif %}
+          {% if site.stats.rating %}<div><dt>{{ nf(site.stats.rating, 1) }}</dt><dd>{{ t.stRating }} ({{ site.stats.reviews }})</dd></div>{% endif %}
+        </dl>{% endif %}
         <div class="agent-line">
           {% if site.agent.photo %}<span class="ag-av">{{ pic(site.agent.photo, '56px', site.agent.name) }}</span>{% else %}<span class="ag-av" aria-hidden="true">{{ site.agent.initials }}</span>{% endif %}
           <div class="ag-t"><b>{{ site.agent.name }}</b><span class="ag-role">{{ L(site.agent.role) if site.agent.role else t.creciLabel }}</span>{% if site.agent.creci %}<span class="ag-creci">{{ site.agent.creci }} · <a class="ag-link" href="{{ url('verificada') }}">{{ t.slSealW }}</a></span>{% endif %}</div>
