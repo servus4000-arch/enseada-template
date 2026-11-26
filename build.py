@@ -395,7 +395,7 @@ def make_ctx(lang, route):
 
 
 # ---------- 4 Stil und Skript ----------
-css = rd('src/site.css') + '\n' + rd('src/guia.css')
+css = rd('src/site.css') + '\n' + rd('src/guia.css') + '\n' + rd('src/design.css')
 css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
 css = re.sub(r'\s*\n\s*', '\n', css).strip()
 JSPRE = "(function(){var ac=window.__ac=new AbortController(),sig=ac.signal;window.__orig=window.__orig||{d:document.addEventListener,w:window.addEventListener};function wrap(o){return function(t,f,p){if(typeof p==='boolean')p={capture:p};p=Object.assign({},p||{});if(!p.signal)p.signal=sig;return o.call(this,t,f,p)}}document.addEventListener=wrap(window.__orig.d);window.addEventListener=wrap(window.__orig.w)})();\n"

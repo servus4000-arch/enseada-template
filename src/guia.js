@@ -394,3 +394,19 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(fit, 150); }, { passive: true });
 })();
+/* Kopfzeile: Waehrung/Sprache als Dropdown (details) – nur eines offen, Klick ausserhalb/Esc schliesst */
+(function () {
+  var dds = function () { return Array.prototype.slice.call(document.querySelectorAll('details.dd')); };
+  document.addEventListener('toggle', function (e) {
+    var d = e.target; if (!d.matches || !d.matches('details.dd') || !d.open) return;
+    dds().forEach(function (x) { if (x !== d) x.open = false; });
+  }, true);
+  document.addEventListener('click', function (e) {
+    var inDd = e.target.closest('details.dd');
+    if (inDd && e.target.closest('[data-cur]')) { setTimeout(function () { inDd.open = false; }, 120); return; }
+    dds().forEach(function (x) { if (x !== inDd) x.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') dds().forEach(function (x) { if (x.open) { x.open = false; var s = x.querySelector('summary'); if (s) s.focus(); } });
+  });
+})();

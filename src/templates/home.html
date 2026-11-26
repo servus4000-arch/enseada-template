@@ -14,12 +14,13 @@
     </div></div>
   </div>
   <div class="hero-search"><div class="wrap">
-    <form class="search" action="{{ url('imoveis') }}" method="get" data-search
+    <form class="search v-b" action="{{ url('imoveis') }}" method="get" data-search
       data-venda="{{ url('imoveis-venda') }}" data-aluguel="{{ url('imoveis-aluguel') }}" data-terrenos="{{ url('imoveis-terrenos') }}">
       <div class="tabs" role="radiogroup" aria-label="{{ t.sDeal }}">
         <label><input type="radio" name="cat" value="venda" checked><span>{{ t.navBuy }}</span></label>
         <label><input type="radio" name="cat" value="aluguel"><span>{{ t.navRent }}</span></label>
-              </div>
+      </div>
+      <div class="s-aside"><span>{{ plural(listings | length, 'obj1', 'objN') }}</span><a href="{{ url('imoveis') }}?mapa=1">{{ icon('map') }}{{ t.mapOpen }}</a></div>
       <div class="fields">
         <label class="field f-wide"><span>{{ t.sWhere }}</span>
           <select name="loc"><option value="">{{ t.sAnyLoc }}</option>{% for x in locs %}<option value="{{ x.slug }}">{{ x.name }}</option>{% endfor %}</select>
@@ -34,9 +35,9 @@
       </div>
     </form>
     <ul class="trust">
-      <li>{{ icon('check') }}<span><b>{{ site.stats.sold }}</b> {{ t.trSold }}</span></li>
-      <li>{{ icon('check') }}<span>{{ t.trSince }} <b>{{ year - site.stats.years }}</b></span></li>
-      <li>{{ icon('check') }}<span><b>{{ nf(site.stats.rating, 1) }}</b> {{ t.trRating }}</span></li>
+      <li><b>{{ site.stats.sold }}</b> <span>{{ t.trSold }}</span></li>
+      <li><b>{{ site.stats.years }}</b> <span>{{ t.stYears }}</span></li>
+      <li><b>{{ nf(site.stats.rating, 1) }}</b> <span>{{ t.trRating }}</span></li>
     </ul>
   </div></div>
 </section>
@@ -65,7 +66,6 @@
     </div>
     <div class="map map-s" data-map="pins"><div class="map-ph">{{ t.mapLoad }}</div></div>
     <script type="application/json" data-pins>{{ pins | tojson_safe }}</script>
-    <p class="map-note">{{ icon('info') }}<span>{{ t.mapNote }}</span></p>
     <div class="tiles{% if locs | length == 6 %} six{% endif %}" style="margin-top:20px">
       {% for x in locs %}
       <a class="tile" href="{{ url('imoveis') }}?loc={{ x.slug }}">
@@ -81,8 +81,8 @@
   <div class="wrap">
     <div class="sec-head"><div><span class="kick">{{ t.trK }}</span><h2>{{ t.trH }}</h2><p>{{ t.trP }}</p></div></div>
     <div class="tr-grid">
-      {% for i, ic, r in [(1,'shield','verificada'),(2,'doc','imoveis'),(3,'alert','golpes'),(4,'check','comprar' if lang == 'pt' else 'comprar-do-exterior')] %}
-      <a class="tr-card" href="{{ url(r) }}"><span class="tr-ic">{{ icon(ic) }}</span><b>{{ t['trC' ~ i ~ 'h'] }}</b><span>{{ t['trC' ~ i ~ 'p'] }}</span></a>
+      {% for i, ic, r in [(1,'shield','verificada'),(2,'doc','imoveis'),(3,'alert','golpes'),(4,'list','comprar' if lang == 'pt' else 'comprar-do-exterior')] %}
+      <a class="tr-card" href="{{ url(r) }}"><span class="tr-ic">{{ icon(ic) }}</span><b>{{ t['trC' ~ i ~ 'h'] }}</b><span class="tr-p">{{ t['trC' ~ i ~ 'p'] }}</span><span class="tr-go">{{ icon('arrow') }}</span></a>
       {% endfor %}
     </div>
   </div>
@@ -90,23 +90,20 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="split">
+    <div class="split split-about">
       <div class="split-media">{{ pic(site.media.about, '(min-width:900px) 560px, 100vw', t.aboutAlt) }}</div>
       <div>
         <h2>{{ t.whyH }}</h2>
         <p>{{ t.whyP }}</p>
-        <div class="stats">
-          <div><b>{{ site.stats.sold }}</b><span>{{ t.stSold }}</span></div>
-          <div><b>{{ site.stats.years }}</b><span>{{ t.stYears }}</span></div>
-          <div><b>{{ site.stats.countries }}</b><span>{{ t.stCountries }}</span></div>
-          <div><b>{{ nf(site.stats.rating, 1) }}</b><span>{{ t.stRating }} ({{ site.stats.reviews }})</span></div>
-        </div>
-        <div class="seal-badge">
-          <span class="sb-ico">{{ icon('shield') }}</span>
-          <b class="sb-name">{{ site.agent.name }}</b>
-          <span class="sb-role">{{ t.creciLabel }}</span>
-          {% if site.agent.creci %}<span class="sb-num">{{ site.agent.creci }}</span>{% endif %}
-          <a class="sb-link" href="{{ url('verificada') }}">{{ t.slSealW }}</a>
+        <dl class="figs">
+          <div><dt>{{ site.stats.sold }}</dt><dd>{{ t.stSold }}</dd></div>
+          <div><dt>{{ site.stats.years }}</dt><dd>{{ t.stYears }}</dd></div>
+          <div><dt>{{ site.stats.countries }}</dt><dd>{{ t.stCountries }}</dd></div>
+          <div><dt>{{ nf(site.stats.rating, 1) }}</dt><dd>{{ t.stRating }} ({{ site.stats.reviews }})</dd></div>
+        </dl>
+        <div class="agent-line">
+          {% if site.agent.photo %}<span class="ag-av">{{ pic(site.agent.photo, '56px', site.agent.name) }}</span>{% else %}<span class="ag-av" aria-hidden="true">{{ site.agent.initials }}</span>{% endif %}
+          <div class="ag-t"><b>{{ site.agent.name }}</b><span class="ag-role">{{ L(site.agent.role) if site.agent.role else t.creciLabel }}</span>{% if site.agent.creci %}<span class="ag-creci">{{ site.agent.creci }} · <a class="ag-link" href="{{ url('verificada') }}">{{ t.slSealW }}</a></span>{% endif %}</div>
         </div>
         <div class="btn-row"><a class="btn btn-primary" href="{{ url('sobre') }}">{{ t.whyBtn }}</a></div>
       </div>
@@ -116,13 +113,13 @@
 
 <section class="sec sec-soft">
   <div class="wrap">
-    <div class="split rev">
+    <div class="split rev split-sell">
       <div class="split-media">{{ pic(site.media.sell, '(min-width:900px) 560px, 100vw', '') }}</div>
       <div>
         <h2>{{ t.sellH }}</h2>
         <p>{{ t.sellP }}</p>
-        <ul class="hl" style="margin-top:18px">
-          {% for k in ['sell1', 'sell2', 'sell3'] %}<li>{{ icon('check') }}<span>{{ t[k] }}</span></li>{% endfor %}
+        <ul class="sell-list">
+          {% for k in ['sell1', 'sell2', 'sell3'] %}<li>{{ t[k] }}</li>{% endfor %}
         </ul>
         <div class="btn-row"><a class="btn btn-primary" href="{{ url('vender') }}">{{ t.sellBtn }}</a><a class="btn btn-line" href="{{ wa(t.waSell) }}" target="_blank" rel="noopener">{{ wa_icon() }} WhatsApp</a></div>
       </div>
@@ -142,9 +139,12 @@
 </section>
 
 
-<section class="sec sec-soft" id="faq">
-  <div class="wrap">
-    <div class="sec-head"><div><h2>{{ t.fqH }}</h2></div></div>
+<section class="sec sec-soft faq-sec" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="faq-intro">
+      <h2>{{ t.fqH }}</h2>
+      <a class="faq-ask" href="{{ wa(t.waHello) }}" target="_blank" rel="noopener">{{ wa_icon() }}<span>{{ t.waWrite }}</span></a>
+    </div>
     {{ m.faq(4) }}
   </div>
 </section>

@@ -21,7 +21,7 @@ Fertiges Website-Template für Immobilienmakler in Pipa (Brasilien). Demo-Marke 
 | `content/paises.json`, `taxas.json` | Länderdaten, Steuer-/Kostensätze |
 | `src/templates/*.html` | Seitenvorlagen (Jinja2) |
 | `src/textos.json`, `textos_neu.json`, `textos_v2.json` | alle festen Texte, je Eintrag pt/en/es/de |
-| `src/site.css` + `src/guia.css` | Gestaltung (beide werden zusammengefügt; Farben/Abstände oben in `:root`) |
+| `src/site.css` + `src/guia.css` + `src/design.css` | Gestaltung (werden in dieser Reihenfolge zusammengefügt; Farben/Abstände oben in `:root`; `design.css` = neue Gestaltungsschicht, gewinnt) |
 | `src/site.js` + `src/guia.js` | Bedienung (Sprachwechsel, Übergänge, Filter, Karte, Rechner) |
 | `src/fonts/`, `src/vendor/`, `src/static/` | Schrift Open Sans, Leaflet, Kartenbilder |
 | `build.py` | baut alles nach `dist/` (enthält auch `typo()`: verhindert Einzelwörter am Zeilenende) |
@@ -69,7 +69,8 @@ Nach JEDER Änderung: bauen, prüfen (keine Fehlermeldung, Build-Meldung „Seit
 - CRECI sichtbar, aber nicht in der Kopfleiste; Formulierung „Maklerin mit CRECI“ (nichts versprechen, was nicht belegt ist).
 - Browsersprache-Umleitung der Startseite ist gewollt (pt-BR bleibt Portugiesisch).
 - Hero = Foto statt Video. Karte bleibt (Verkaufsfunktion). Blog ist optionales Modul.
-- Mobilmenü: 6 Punkte untereinander. Social-Icons in Originalfarben. CRECI-Siegel mittig/gold.
+- Mobilmenü: 6 Punkte untereinander.
+- Startseiten-Überarbeitung Nov 2026 (Ben): eine Schrift, nur Stärken 400/600, kein gestauchter Abstand, keine Großbuchstaben-Etiketten; Währung + Sprache als Dropdown; Merkliste als Herz im Header (keine rote Pille); keine Häkchen-Reihen; Social-Icons einfarbig (ersetzt „Originalfarben“); Makler-Zeile statt goldenem CRECI-Siegel; Demo-Leiste im Footer entfernt; Karten-Hinweis „ungefähre Lage“ auf der Startseite entfernt. Neue Gestaltung liegt in `src/design.css` (wird nach site.css + guia.css geladen).
 - Karte: OpenStreetMap-Kacheln (Google-Kacheln sind nicht erlaubt). Bei vielen Besuchern eigenen Kachel-Anbieter eintragen (`src/site.js`, Zeile `tile.openstreetmap.org`).
 - Alles muss kostenlos laufen (GitHub Pages, keine bezahlten Dienste).
 - Letzte Linie des Besitzers: Website steht zu ca. 60–70 %, es wird nur Feinschliff gemacht („wie Apple“: ruhig, flüssig, präzise), keine neuen Bereiche ohne Absprache.
